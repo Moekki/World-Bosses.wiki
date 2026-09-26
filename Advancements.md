@@ -9,22 +9,22 @@ All World Bosses advancements are in their own tab. Challenges need something ex
   - <img src="images/items/dune_element.png" width="20" height="20" alt="Dune Element" title="Dune Element"> **Dune Devourer** – Defeat Nekhraz, the Dune Devourer. *(challenge)*
     -  **Nekhraz: Against the Clock** – Defeat Nekhraz within 5 minutes of the summoning *(challenge)*
     -  **Nekhraz: No Armor Needed** – Defeat Nekhraz without wearing any armor during the whole fight *(challenge)*
-  - <img src="images/items/infernal_element.png" width="20" height="20" alt="Infernal Element" title="Infernal Element"> **Infernal Conqueror** – Defeat Varkhul, the Infernal Warlord. *(challenge)*
+  - <img src="images/items/infernal_element.png" width="20" height="20" alt="Infernal Element" title="Infernal Element"> **Infernal Conqueror** – Defeat Varkhul, the Molten Warlord. *(challenge)*
     -  **Varkhul: Against the Clock** – Defeat Varkhul within 5 minutes of the summoning *(challenge)*
     -  **Varkhul: No Armor Needed** – Defeat Varkhul without wearing any armor during the whole fight *(challenge)*
   - <img src="images/items/verdant_element.png" width="20" height="20" alt="Verdant Element" title="Verdant Element"> **Rootbreaker** – Defeat Sylvaron, the Rootbound King. *(challenge)*
     -  **Sylvaron: Against the Clock** – Defeat Sylvaron within 5 minutes of the summoning *(challenge)*
     -  **Sylvaron: No Armor Needed** – Defeat Sylvaron without wearing any armor during the whole fight *(challenge)*
-  - <img src="images/items/soul_element.png" width="20" height="20" alt="Soul Element" title="Soul Element"> **Soul Eclipse Survivor** – Defeat Morvath, the Soul Eclipse. *(challenge)*
+  - <img src="images/items/soul_element.png" width="20" height="20" alt="Soul Element" title="Soul Element"> **Soul Eclipse Survivor** – Defeat Morvath, the Eclipse Reaper. *(challenge)*
     -  **Morvath: Against the Clock** – Defeat Morvath within 5 minutes of the summoning *(challenge)*
     -  **Morvath: No Armor Needed** – Defeat Morvath without wearing any armor during the whole fight *(challenge)*
   - <img src="images/items/storm_element.png" width="20" height="20" alt="Storm Element" title="Storm Element"> **Stormbound Victor** – Defeat Aureon, the Stormforged Breeze Chief. *(challenge)*
     -  **Aureon: Against the Clock** – Defeat Aureon within 5 minutes of the summoning *(challenge)*
     -  **Aureon: No Armor Needed** – Defeat Aureon without wearing any armor during the whole fight *(challenge)*
-  - <img src="images/items/void_element.png" width="20" height="20" alt="Void Element" title="Void Element"> **Void Ascendant** – Defeat Elyndra, the Void Seraph. *(challenge)*
+  - <img src="images/items/void_element.png" width="20" height="20" alt="Void Element" title="Void Element"> **Void Ascendant** – Defeat Elyndra, the Shattered Void Queen. *(challenge)*
     -  **Elyndra: Against the Clock** – Defeat Elyndra within 5 minutes of the summoning *(challenge)*
     -  **Elyndra: No Armor Needed** – Defeat Elyndra without wearing any armor during the whole fight *(challenge)*
-  - <img src="images/items/primordial_core.png" width="20" height="20" alt="Primordial Core" title="Primordial Core"> **Worldbreaker's End** – Defeat Astrael, the Primordial Worldbreaker. *(challenge)*
+  - <img src="images/items/primordial_core.png" width="20" height="20" alt="Primordial Core" title="Primordial Core"> **Worldbreaker's End** – Defeat Astrael, the Primordial Sovereign. *(challenge)*
     -  **Astrael: Against the Clock** – Defeat Astrael within 5 minutes of the summoning *(challenge)*
     -  **Astrael: No Armor Needed** – Defeat Astrael without wearing any armor during the whole fight *(challenge)*
     - <img src="images/items/worldbreaker_igniter.png" width="20" height="20" alt="Worldbreaker Igniter" title="Worldbreaker Igniter"> **Beyond the Strings** – Ignite a Worldbreaker Portal. *(goal)*
