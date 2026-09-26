@@ -7,7 +7,7 @@ The realm is a dimension of floating islands in three layers. Below them there i
 ## Opening the portal
 
 1. **Worldbreaker Dust** <img src="images/items/worldbreaker_dust.png" width="20"> – Sylvaron, Aureon, Nekhraz, Varkhul, Morvath and Elyndra each give every rewarded player 2–4 dust. Four dust make one **Worldbreaker Block**.
-2. **The frame** – build an upright frame of Worldbreaker Blocks in the Overworld, like a Nether portal: at least 3 wide and 4 tall inside, up to 64 × 64. The corners are optional.
+2. **The frame** – build an upright frame of Worldbreaker Blocks in the Overworld, like a Nether portal: at least 3 wide and 4 tall counting the frame (1 × 2 inside), up to 64 × 64 inside. The corners are optional.
 3. **Primordial Spark** <img src="images/items/primordial_spark.png" width="20"> – Astrael leaves one. Two sparks and two iron ingots make a **Worldbreaker Igniter** <img src="images/items/worldbreaker_igniter.png" width="20">.
 4. **Ignite** – use the igniter on the inside of the finished frame. It is used up and the portal opens. On the other side a return portal is built for you. The igniter only reacts to a complete, empty frame, so a misclick never wastes it.
 
