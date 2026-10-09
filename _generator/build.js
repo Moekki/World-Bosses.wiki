@@ -17,6 +17,10 @@ const read = f => fs.readFileSync(f, 'utf8');
 const readJson = f => JSON.parse(read(f));
 const stripComments = t => t.replace(/^\s*\/\/.*$/mg, '');
 const LANG = readJson(path.join(ASSETS, 'lang', 'en_us.json'));
+const MC_VERSION = (read(path.join(MOD, 'gradle.properties')).match(/^minecraft_version=(.+)$/m) || [])[1]?.trim();
+const VANILLA_JAR = require('./vanilla-icons').findClientJar(MC_VERSION);
+const VANILLA = VANILLA_JAR ? require('./vanilla-icons').createRenderer(VANILLA_JAR) : null;
+if (!VANILLA) console.warn(`no Minecraft ${MC_VERSION} client jar found (set MC_CLIENT_JAR) - vanilla items get no icons`);
 const CFG_TEXT = read(path.join(CONFIG, 'worldbosses.json'));
 const CFG = JSON.parse(stripComments(CFG_TEXT));
 const write = (name, text) => { fs.writeFileSync(path.join(WIKI, name + '.md'), text.trim() + '\n'); console.log('wrote', name); };
@@ -30,15 +34,31 @@ const comment = (section, key) => COMMENTS[`${section}.${key}`] ?? COMMENTS[key]
 const humanize = id => id.split(':').pop().split('_').map(w => w[0].toUpperCase() + w.slice(1)).join(' ');
 function nameOf(id) {
   const [ns, p] = id.includes(':') ? id.split(':') : ['minecraft', id];
-  return LANG[`item.${ns}.${p}`] || LANG[`block.${ns}.${p}`] || LANG[`entity.${ns}.${p}`] || humanize(p);
+  return LANG[`item.${ns}.${p}`] || LANG[`block.${ns}.${p}`] || LANG[`entity.${ns}.${p}`] || (ns === 'minecraft' && VANILLA?.name(id)) || humanize(p);
 }
 const ICON_DIR = path.join(ASSETS, 'textures', 'item');
-const hasIcon = id => id.startsWith('worldbosses:') && fs.existsSync(path.join(ICON_DIR, id.split(':')[1] + '.png'));
-function icon(id, size = 32) {
-  return hasIcon(id) ? `<img src="images/items/${id.split(':')[1]}.png" width="${size}" height="${size}" alt="${nameOf(id)}" title="${nameOf(id)}">` : '';
+// vanilla icons are rendered from the client jar into images/vanilla, only for the items the pages use
+const VANILLA_DIR = path.join(WIKI, 'images', 'vanilla');
+const vanillaIcons = new Map();
+function vanillaIcon(id) {
+  if (!VANILLA) return false;
+  const p = id.replace(/^minecraft:/, '');
+  if (!vanillaIcons.has(p)) {
+    const png = VANILLA.render('minecraft:' + p);
+    if (png) fs.writeFileSync(path.join(VANILLA_DIR, p + '.png'), png); else console.warn('no vanilla icon for', id);
+    vanillaIcons.set(p, !!png);
+  }
+  return vanillaIcons.get(p);
+}
+const isVanilla = id => id.startsWith('minecraft:') || !id.includes(':');
+const hasIcon = id => isVanilla(id) ? vanillaIcon(id) : id.startsWith('worldbosses:') && fs.existsSync(path.join(ICON_DIR, id.split(':')[1] + '.png'));
+const iconSrc = id => isVanilla(id) ? `images/vanilla/${id.replace(/^minecraft:/, '')}.png` : `images/items/${id.split(':')[1]}.png`;
+function icon(id, size = 32, title = nameOf(id)) {
+  return hasIcon(id) ? `<img src="${iconSrc(id)}" width="${size}" height="${size}" alt="${title}" title="${title}">` : '';
 }
 const itemLabel = id => `${icon(id, 24)} ${nameOf(id)}`.trim();
 function copyIcons() {
+  if (VANILLA) { fs.rmSync(VANILLA_DIR, { recursive: true, force: true }); fs.mkdirSync(VANILLA_DIR, { recursive: true }); }
   const out = path.join(WIKI, 'images', 'items'); fs.mkdirSync(out, { recursive: true });
   for (const f of fs.readdirSync(ICON_DIR)) if (f.endsWith('.png') && !f.includes('palette')) fs.copyFileSync(path.join(ICON_DIR, f), path.join(out, f));
 }
@@ -50,7 +70,11 @@ const ingredientName = ing => {
   return '?';
 };
 const ingredientCell = ing => {
-  if (typeof ing === 'string' && !ing.startsWith('#') && hasIcon(ing)) return icon(ing, 32);
+  const item = typeof ing === 'string' && !ing.startsWith('#') ? ing : ing?.item;
+  if (item && hasIcon(item)) return icon(item, 32);
+  const tag = typeof ing === 'string' && ing.startsWith('#') ? ing : ing?.tag && '#' + ing.tag;
+  const tagItem = tag && VANILLA?.tagItem(tag);
+  if (tagItem && hasIcon(tagItem)) return `${icon(tagItem, 32, ingredientName(ing))}<br><sub>any</sub>`;
   return `<sub>${ingredientName(ing)}</sub>`;
 };
 

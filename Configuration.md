@@ -212,6 +212,7 @@ Settings that apply to all bosses: global multipliers, arena rules, limits.
 | `despawnAfterNoPlayersSeconds` | `1800` | How long with nobody near before it is removed. |
 | `warningMessages` | `true` | Show arena warnings in the chat. |
 | `dropRewardsWhenNoEligiblePlayers` | `true` | Drop the rewards on the ground if nobody qualifies for them. |
+| `allowAnyDimension` | `false` | Shrine rituals work in every dimension, e.g. Nether and End bosses in the Overworld. Biome rules then only apply in the boss's home dimension. |
 
 ### loyalCompanionsCompatibility
 

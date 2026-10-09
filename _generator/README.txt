@@ -2,6 +2,9 @@ World Bosses wiki tools
 
 build.js        Rebuilds the data pages from the mod: the eleven boss pages, Recipes, Raid-Caches, Advancements and
                 Configuration, and copies the item icons to images/items. Hand-written pages are left alone.
+vanilla-icons.js Renders the inventory icons of the vanilla items the pages use (images/vanilla) from the Minecraft
+                client jar in ~/.gradle/caches/fabric-loom/<minecraft_version>/ (or MC_CLIENT_JAR). build.js calls it.
+                Single icons for checking: node _generator/vanilla-icons.js <out dir> <item id>...
 check-links.js  Checks that every link points to an existing page and heading, and that every image exists.
 
 After changing the mod:
