@@ -11,13 +11,13 @@ Offer an Umbral Sigil at a Shadow Altar in the Umbral Depths.
 |---|---|
 | Layer | Umbral Depths |
 | Altar | Shadow Altar |
-| Sigil | <img src="images/items/umbral_sigil.png" width="24" height="24" alt="Umbral Sigil" title="Umbral Sigil"> Umbral Sigil |
+| Sigil | <img align="middle" src="images/items/umbral_sigil.png" width="32" height="32" alt="Umbral Sigil" title="Umbral Sigil"> Umbral Sigil |
 
 Right-click the altar with the sigil. The boss rises on the altar after a short charge. Only one boss per altar at a time; nothing happens on Peaceful.
 
 **Sigil recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td><td align="center" width="40" height="40"><img src="images/items/sentinel_heart.png" width="32" height="32" alt="Sentinel Heart" title="Sentinel Heart"></td><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td><td align="center" width="40" height="40"><img src="images/items/umbrite.png" width="32" height="32" alt="Umbrite" title="Umbrite"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/umbral_sigil.png" width="32" height="32" alt="Umbral Sigil" title="Umbral Sigil"><br><b>Umbral Sigil</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td></tr><tr><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td><td align="center"><img src="images/items/sentinel_heart.png" width="40" height="40" alt="Sentinel Heart" title="Sentinel Heart"></td><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td></tr><tr><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td><td align="center"><img src="images/items/umbrite.png" width="40" height="40" alt="Umbrite" title="Umbrite"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/umbral_sigil.png" width="48" height="48" alt="Umbral Sigil" title="Umbral Sigil"><br><b>Umbral Sigil</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -39,9 +39,9 @@ Scepter blows, soul bolts from range, a shadow step behind his target, raised sk
 
 ## Rewards
 - [Umbral Raid Cache](Raid-Caches#umbral-raid-cache)
-- <img src="images/items/shadow_crown.png" width="24" height="24" alt="Shadow Crown" title="Shadow Crown"> Shadow Crown (placeable trophy)
-- <img src="images/items/primordium_ingot.png" width="24" height="24" alt="Primordium Ingot" title="Primordium Ingot"> Primordium Ingot ×1–2
-- <img src="images/items/shadow_soul_shard.png" width="24" height="24" alt="Shadow Soul Shard" title="Shadow Soul Shard"> Shadow Soul Shard – exactly one per death, for the [Void Sigil](Shadow-Weaver)
+- <img align="middle" src="images/items/shadow_crown.png" width="32" height="32" alt="Shadow Crown" title="Shadow Crown"> Shadow Crown (placeable trophy)
+- <img align="middle" src="images/items/primordium_ingot.png" width="32" height="32" alt="Primordium Ingot" title="Primordium Ingot"> Primordium Ingot ×1–2
+- <img align="middle" src="images/items/shadow_soul_shard.png" width="32" height="32" alt="Shadow Soul Shard" title="Shadow Soul Shard"> Shadow Soul Shard – exactly one per death, for the [Void Sigil](Shadow-Weaver)
 - 600 XP
 
 ---

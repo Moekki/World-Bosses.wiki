@@ -11,13 +11,13 @@ Offer a Sky Sigil at a Sky Altar in the Celestial Heights.
 |---|---|
 | Layer | Celestial Heights |
 | Altar | Sky Altar |
-| Sigil | <img src="images/items/sky_sigil.png" width="24" height="24" alt="Sky Sigil" title="Sky Sigil"> Sky Sigil |
+| Sigil | <img align="middle" src="images/items/sky_sigil.png" width="32" height="32" alt="Sky Sigil" title="Sky Sigil"> Sky Sigil |
 
 Right-click the altar with the sigil. The boss rises on the altar after a short charge. Only one boss per altar at a time; nothing happens on Peaceful.
 
 **Sigil recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td><td align="center" width="40" height="40"><img src="images/items/sentinel_heart.png" width="32" height="32" alt="Sentinel Heart" title="Sentinel Heart"></td><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td><td align="center" width="40" height="40"><img src="images/items/caelestine.png" width="32" height="32" alt="Caelestine" title="Caelestine"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/sky_sigil.png" width="32" height="32" alt="Sky Sigil" title="Sky Sigil"><br><b>Sky Sigil</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td></tr><tr><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td><td align="center"><img src="images/items/sentinel_heart.png" width="40" height="40" alt="Sentinel Heart" title="Sentinel Heart"></td><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td></tr><tr><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td><td align="center"><img src="images/items/caelestine.png" width="40" height="40" alt="Caelestine" title="Caelestine"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/sky_sigil.png" width="48" height="48" alt="Sky Sigil" title="Sky Sigil"><br><b>Sky Sigil</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -39,9 +39,9 @@ Beak and talons, a wing gust that hurls you back - off the island if you are car
 
 ## Rewards
 - [Griffin Raid Cache](Raid-Caches#griffin-raid-cache)
-- <img src="images/items/griffin_feather.png" width="24" height="24" alt="Griffin Feather" title="Griffin Feather"> Griffin Feather (placeable trophy)
-- <img src="images/items/primordium_ingot.png" width="24" height="24" alt="Primordium Ingot" title="Primordium Ingot"> Primordium Ingot ×1–2
-- <img src="images/items/storm_soul_shard.png" width="24" height="24" alt="Storm Soul Shard" title="Storm Soul Shard"> Storm Soul Shard – exactly one per death, for the [Void Sigil](Shadow-Weaver)
+- <img align="middle" src="images/items/griffin_feather.png" width="32" height="32" alt="Griffin Feather" title="Griffin Feather"> Griffin Feather (placeable trophy)
+- <img align="middle" src="images/items/primordium_ingot.png" width="32" height="32" alt="Primordium Ingot" title="Primordium Ingot"> Primordium Ingot ×1–2
+- <img align="middle" src="images/items/storm_soul_shard.png" width="32" height="32" alt="Storm Soul Shard" title="Storm Soul Shard"> Storm Soul Shard – exactly one per death, for the [Void Sigil](Shadow-Weaver)
 - 600 XP
 
 ---

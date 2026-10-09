@@ -11,13 +11,13 @@ Offer a Void Sigil at a Weaver Altar in the Shadowed Reach.
 |---|---|
 | Layer | Shadowed Reach |
 | Altar | Weaver Altar |
-| Sigil | <img src="images/items/void_sigil.png" width="24" height="24" alt="Void Sigil" title="Void Sigil"> Void Sigil |
+| Sigil | <img align="middle" src="images/items/void_sigil.png" width="32" height="32" alt="Void Sigil" title="Void Sigil"> Void Sigil |
 
 The Void Sigil needs **two soul shards of each realm boss**. Each realm boss leaves exactly one soul shard per death, no matter how many players fought – so each of them has to fall twice. The summoning is a twelve-second ceremony: threads spin out from the eight pillars, a wheel of light turns above the altar, and the Weaver unfolds on it.
 
 **Sigil recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/shadow_soul_shard.png" width="32" height="32" alt="Shadow Soul Shard" title="Shadow Soul Shard"></td><td align="center" width="40" height="40"><img src="images/items/dragon_soul_shard.png" width="32" height="32" alt="Dragon Soul Shard" title="Dragon Soul Shard"></td><td align="center" width="40" height="40"><img src="images/items/storm_soul_shard.png" width="32" height="32" alt="Storm Soul Shard" title="Storm Soul Shard"></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><img src="images/items/primordium_ingot.png" width="32" height="32" alt="Primordium Ingot" title="Primordium Ingot"></td><td align="center" width="40" height="40"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/shadow_soul_shard.png" width="32" height="32" alt="Shadow Soul Shard" title="Shadow Soul Shard"></td><td align="center" width="40" height="40"><img src="images/items/dragon_soul_shard.png" width="32" height="32" alt="Dragon Soul Shard" title="Dragon Soul Shard"></td><td align="center" width="40" height="40"><img src="images/items/storm_soul_shard.png" width="32" height="32" alt="Storm Soul Shard" title="Storm Soul Shard"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/void_sigil.png" width="32" height="32" alt="Void Sigil" title="Void Sigil"><br><b>Void Sigil</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/items/shadow_soul_shard.png" width="40" height="40" alt="Shadow Soul Shard" title="Shadow Soul Shard"></td><td align="center"><img src="images/items/dragon_soul_shard.png" width="40" height="40" alt="Dragon Soul Shard" title="Dragon Soul Shard"></td><td align="center"><img src="images/items/storm_soul_shard.png" width="40" height="40" alt="Storm Soul Shard" title="Storm Soul Shard"></td></tr><tr><td align="center"><img src="images/empty.png" width="40" height="40" alt=""></td><td align="center"><img src="images/items/primordium_ingot.png" width="40" height="40" alt="Primordium Ingot" title="Primordium Ingot"></td><td align="center"><img src="images/empty.png" width="40" height="40" alt=""></td></tr><tr><td align="center"><img src="images/items/shadow_soul_shard.png" width="40" height="40" alt="Shadow Soul Shard" title="Shadow Soul Shard"></td><td align="center"><img src="images/items/dragon_soul_shard.png" width="40" height="40" alt="Dragon Soul Shard" title="Dragon Soul Shard"></td><td align="center"><img src="images/items/storm_soul_shard.png" width="40" height="40" alt="Storm Soul Shard" title="Storm Soul Shard"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/void_sigil.png" width="48" height="48" alt="Void Sigil" title="Void Sigil"><br><b>Void Sigil</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -46,9 +46,9 @@ Binds players with shadow threads and pulls them in. Calls shadow clones - while
 
 ## Rewards
 - [Weaver Raid Cache](Raid-Caches#weaver-raid-cache)
-- <img src="images/items/weaver_spindle.png" width="24" height="24" alt="Weaver's Spindle" title="Weaver's Spindle"> Weaver's Spindle (placeable trophy)
-- <img src="images/items/primordium_ingot.png" width="24" height="24" alt="Primordium Ingot" title="Primordium Ingot"> Primordium Ingot ×1–2
-- <img src="images/items/shadow_fragment.png" width="24" height="24" alt="Shadow Fragment" title="Shadow Fragment"> Shadow Fragment ×2 – for [Shadowbreaker gear](Gear-and-Upgrades#shadowbreaker)
+- <img align="middle" src="images/items/weaver_spindle.png" width="32" height="32" alt="Weaver's Spindle" title="Weaver's Spindle"> Weaver's Spindle (placeable trophy)
+- <img align="middle" src="images/items/primordium_ingot.png" width="32" height="32" alt="Primordium Ingot" title="Primordium Ingot"> Primordium Ingot ×1–2
+- <img align="middle" src="images/items/shadow_fragment.png" width="32" height="32" alt="Shadow Fragment" title="Shadow Fragment"> Shadow Fragment ×2 – for [Shadowbreaker gear](Gear-and-Upgrades#shadowbreaker)
 - 1200 XP
 
 ---

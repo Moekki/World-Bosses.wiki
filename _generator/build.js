@@ -19,7 +19,7 @@ const stripComments = t => t.replace(/^\s*\/\/.*$/mg, '');
 const LANG = readJson(path.join(ASSETS, 'lang', 'en_us.json'));
 const MC_VERSION = (read(path.join(MOD, 'gradle.properties')).match(/^minecraft_version=(.+)$/m) || [])[1]?.trim();
 const VANILLA_JAR = require('./vanilla-icons').findClientJar(MC_VERSION);
-const VANILLA = VANILLA_JAR ? require('./vanilla-icons').createRenderer(VANILLA_JAR) : null;
+const VANILLA = VANILLA_JAR ? require('./vanilla-icons').createRenderer(VANILLA_JAR, [RES]) : null;
 if (!VANILLA) console.warn(`no Minecraft ${MC_VERSION} client jar found (set MC_CLIENT_JAR) - vanilla items get no icons`);
 const CFG_TEXT = read(path.join(CONFIG, 'worldbosses.json'));
 const CFG = JSON.parse(stripComments(CFG_TEXT));
@@ -37,28 +37,32 @@ function nameOf(id) {
   return LANG[`item.${ns}.${p}`] || LANG[`block.${ns}.${p}`] || LANG[`entity.${ns}.${p}`] || (ns === 'minecraft' && VANILLA?.name(id)) || humanize(p);
 }
 const ICON_DIR = path.join(ASSETS, 'textures', 'item');
-// vanilla icons are rendered from the client jar into images/vanilla, only for the items the pages use
-const VANILLA_DIR = path.join(WIKI, 'images', 'vanilla');
-const vanillaIcons = new Map();
-function vanillaIcon(id) {
-  if (!VANILLA) return false;
-  const p = id.replace(/^minecraft:/, '');
-  if (!vanillaIcons.has(p)) {
-    const png = VANILLA.render('minecraft:' + p);
-    if (png) fs.writeFileSync(path.join(VANILLA_DIR, p + '.png'), png); else console.warn('no vanilla icon for', id);
-    vanillaIcons.set(p, !!png);
-  }
-  return vanillaIcons.get(p);
-}
+// icons without an item texture are rendered from the item models, only for the items the pages use: vanilla items
+// from the client jar into images/vanilla, mod blocks into images/blocks
+const VANILLA_DIR = path.join(WIKI, 'images', 'vanilla'), BLOCK_DIR = path.join(WIKI, 'images', 'blocks');
 const isVanilla = id => id.startsWith('minecraft:') || !id.includes(':');
-const hasIcon = id => isVanilla(id) ? vanillaIcon(id) : id.startsWith('worldbosses:') && fs.existsSync(path.join(ICON_DIR, id.split(':')[1] + '.png'));
-const iconSrc = id => isVanilla(id) ? `images/vanilla/${id.replace(/^minecraft:/, '')}.png` : `images/items/${id.split(':')[1]}.png`;
+const hasItemTexture = id => id.startsWith('worldbosses:') && fs.existsSync(path.join(ICON_DIR, id.split(':')[1] + '.png'));
+const renderedIcons = new Map();
+function renderedIcon(id) {
+  if (!VANILLA) return false;
+  const full = isVanilla(id) ? 'minecraft:' + id.replace(/^minecraft:/, '') : id;
+  if (!renderedIcons.has(full)) {
+    const png = VANILLA.render(full);
+    if (png) fs.writeFileSync(path.join(isVanilla(id) ? VANILLA_DIR : BLOCK_DIR, full.split(':')[1] + '.png'), png); else console.warn('no icon for', id);
+    renderedIcons.set(full, !!png);
+  }
+  return renderedIcons.get(full);
+}
+const hasIcon = id => hasItemTexture(id) || ((isVanilla(id) || id.startsWith('worldbosses:')) && renderedIcon(id));
+const iconSrc = id => isVanilla(id) ? `images/vanilla/${id.replace(/^minecraft:/, '')}.png`
+  : `images/${hasItemTexture(id) ? 'items' : 'blocks'}/${id.split(':')[1]}.png`;
 function icon(id, size = 32, title = nameOf(id)) {
   return hasIcon(id) ? `<img src="${iconSrc(id)}" width="${size}" height="${size}" alt="${title}" title="${title}">` : '';
 }
-const itemLabel = id => `${icon(id, 24)} ${nameOf(id)}`.trim();
+const itemLabel = id => `${icon(id, 32).replace('<img ', '<img align="middle" ')} ${nameOf(id)}`.trim();
 function copyIcons() {
-  if (VANILLA) { fs.rmSync(VANILLA_DIR, { recursive: true, force: true }); fs.mkdirSync(VANILLA_DIR, { recursive: true }); }
+  if (VANILLA) for (const d of [VANILLA_DIR, BLOCK_DIR]) { fs.rmSync(d, { recursive: true, force: true }); fs.mkdirSync(d, { recursive: true }); }
+  fs.writeFileSync(path.join(WIKI, 'images', 'empty.png'), require('./vanilla-icons').blankPng());
   const out = path.join(WIKI, 'images', 'items'); fs.mkdirSync(out, { recursive: true });
   for (const f of fs.readdirSync(ICON_DIR)) if (f.endsWith('.png') && !f.includes('palette')) fs.copyFileSync(path.join(ICON_DIR, f), path.join(out, f));
 }
@@ -71,31 +75,32 @@ const ingredientName = ing => {
 };
 const ingredientCell = ing => {
   const item = typeof ing === 'string' && !ing.startsWith('#') ? ing : ing?.item;
-  if (item && hasIcon(item)) return icon(item, 32);
+  if (item && hasIcon(item)) return icon(item, 40);
   const tag = typeof ing === 'string' && ing.startsWith('#') ? ing : ing?.tag && '#' + ing.tag;
   const tagItem = tag && VANILLA?.tagItem(tag);
-  if (tagItem && hasIcon(tagItem)) return `${icon(tagItem, 32, ingredientName(ing))}<br><sub>any</sub>`;
+  if (tagItem && hasIcon(tagItem)) return `${icon(tagItem, 40, ingredientName(ing))}<br><sub>any</sub>`;
   return `<sub>${ingredientName(ing)}</sub>`;
 };
 
 // ---------------- recipes
+const EMPTY_SLOT = '<img src="images/empty.png" width="40" height="40" alt="">';
 const RECIPES = fs.readdirSync(path.join(DATA, 'recipe')).map(f => ({ id: f.replace('.json', ''), ...readJson(path.join(DATA, 'recipe', f)) }));
 const resultId = r => typeof r.result === 'string' ? r.result : r.result?.id;
 function recipeHtml(r) {
   const out = resultId(r);
   if (r.type === 'minecraft:crafting_shaped') {
     const rows = r.pattern.map(row => row.padEnd(3, ' '));
-    const cells = rows.map(row => '<tr>' + [...row].map(ch => `<td align="center" width="40" height="40">${ch === ' ' ? '' : ingredientCell(r.key[ch])}</td>`).join('') + '</tr>').join('');
+    const cells = rows.map(row => '<tr>' + [...row].map(ch => `<td align="center">${ch === ' ' ? EMPTY_SLOT : ingredientCell(r.key[ch])}</td>`).join('') + '</tr>').join('');
     const count = r.result.count > 1 ? ` ×${r.result.count}` : '';
-    return `<table><tr><td><table>${cells}</table></td><td>➜</td><td align="center">${icon(out, 32)}<br><b>${nameOf(out)}</b>${count}</td></tr></table>`;
+    return `<table><tr><td><table>${cells}</table></td><td>➜</td><td align="center">${icon(out, 48)}<br><b>${nameOf(out)}</b>${count}</td></tr></table>`;
   }
   if (r.type === 'minecraft:crafting_shapeless') {
     const count = r.result.count > 1 ? ` ×${r.result.count}` : '';
-    return `<table><tr><td>${r.ingredients.map(ingredientCell).join(' + ')}</td><td>➜</td><td align="center">${icon(out, 32)}<br><b>${nameOf(out)}</b>${count}</td></tr></table>`;
+    return `<table><tr><td>${r.ingredients.map(ingredientCell).join(' + ')}</td><td>➜</td><td align="center">${icon(out, 48)}<br><b>${nameOf(out)}</b>${count}</td></tr></table>`;
   }
   if (r.type === 'minecraft:smithing_transform' || r.type === 'worldbosses:shadowbreaker_smithing') {
     const base = r.type === 'worldbosses:shadowbreaker_smithing' ? `${ingredientCell(r.base)}<br><sub>at +5</sub>` : ingredientCell(r.base);
-    return `<table><tr><td align="center">${ingredientCell(r.template)}</td><td>+</td><td align="center">${base}</td><td>+</td><td align="center">${ingredientCell(r.addition)}</td><td>➜</td><td align="center">${icon(out, 32)}<br><b>${nameOf(out)}</b></td></tr></table>`;
+    return `<table><tr><td align="center">${ingredientCell(r.template)}</td><td>+</td><td align="center">${base}</td><td>+</td><td align="center">${ingredientCell(r.addition)}</td><td>➜</td><td align="center">${icon(out, 48)}<br><b>${nameOf(out)}</b></td></tr></table>`;
   }
   if (r.type === 'worldbosses:gear_upgrade') {
     return `<table><tr><td align="center">${ingredientCell(r.template)}</td><td>+</td><td align="center"><sub>Worldbreaker or Shadowbreaker gear</sub></td><td>+</td><td align="center">${ingredientCell(r.addition)}</td><td>➜</td><td align="center"><sub>same gear, one level higher</sub></td></tr></table>`;

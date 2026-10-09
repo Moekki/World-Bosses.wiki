@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | Overworld Shrine |
-| Offering | <img src="images/items/sunken_scarab.png" width="24" height="24" alt="Sunken Scarab" title="Sunken Scarab"> Sunken Scarab |
+| Offering | <img align="middle" src="images/items/sunken_scarab.png" width="32" height="32" alt="Sunken Scarab" title="Sunken Scarab"> Sunken Scarab |
 | Where | Desert, Badlands, Eroded Badlands, Wooded Badlands |
 
 Put the offering into the shrine and start the ritual. See [Shrines and Rituals](Shrines-and-Rituals).
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/vanilla/sandstone.png" width="32" height="32" alt="Sandstone" title="Sandstone"></td><td align="center" width="40" height="40"><img src="images/vanilla/gold_ingot.png" width="32" height="32" alt="Gold Ingot" title="Gold Ingot"></td><td align="center" width="40" height="40"><img src="images/vanilla/sandstone.png" width="32" height="32" alt="Sandstone" title="Sandstone"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/blaze_powder.png" width="32" height="32" alt="Blaze Powder" title="Blaze Powder"></td><td align="center" width="40" height="40"><img src="images/vanilla/turtle_scute.png" width="32" height="32" alt="Turtle Scute" title="Turtle Scute"></td><td align="center" width="40" height="40"><img src="images/vanilla/blaze_powder.png" width="32" height="32" alt="Blaze Powder" title="Blaze Powder"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/sandstone.png" width="32" height="32" alt="Sandstone" title="Sandstone"></td><td align="center" width="40" height="40"><img src="images/vanilla/gold_ingot.png" width="32" height="32" alt="Gold Ingot" title="Gold Ingot"></td><td align="center" width="40" height="40"><img src="images/vanilla/sandstone.png" width="32" height="32" alt="Sandstone" title="Sandstone"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/sunken_scarab.png" width="32" height="32" alt="Sunken Scarab" title="Sunken Scarab"><br><b>Sunken Scarab</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/vanilla/sandstone.png" width="40" height="40" alt="Sandstone" title="Sandstone"></td><td align="center"><img src="images/vanilla/gold_ingot.png" width="40" height="40" alt="Gold Ingot" title="Gold Ingot"></td><td align="center"><img src="images/vanilla/sandstone.png" width="40" height="40" alt="Sandstone" title="Sandstone"></td></tr><tr><td align="center"><img src="images/vanilla/blaze_powder.png" width="40" height="40" alt="Blaze Powder" title="Blaze Powder"></td><td align="center"><img src="images/vanilla/turtle_scute.png" width="40" height="40" alt="Turtle Scute" title="Turtle Scute"></td><td align="center"><img src="images/vanilla/blaze_powder.png" width="40" height="40" alt="Blaze Powder" title="Blaze Powder"></td></tr><tr><td align="center"><img src="images/vanilla/sandstone.png" width="40" height="40" alt="Sandstone" title="Sandstone"></td><td align="center"><img src="images/vanilla/gold_ingot.png" width="40" height="40" alt="Gold Ingot" title="Gold Ingot"></td><td align="center"><img src="images/vanilla/sandstone.png" width="40" height="40" alt="Sandstone" title="Sandstone"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/sunken_scarab.png" width="48" height="48" alt="Sunken Scarab" title="Sunken Scarab"><br><b>Sunken Scarab</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -58,10 +58,10 @@ Sand pressure, slowing effects and brutal close-range attacks.
 
 ## Rewards
 Every player who fought within 96 blocks gets:
-- <img src="images/items/dune_element.png" width="24" height="24" alt="Dune Element" title="Dune Element"> Dune Element
-- <img src="images/items/nekhraz_shard.png" width="24" height="24" alt="Nekhraz Shard" title="Nekhraz Shard"> Nekhraz Shard
+- <img align="middle" src="images/items/dune_element.png" width="32" height="32" alt="Dune Element" title="Dune Element"> Dune Element
+- <img align="middle" src="images/items/nekhraz_shard.png" width="32" height="32" alt="Nekhraz Shard" title="Nekhraz Shard"> Nekhraz Shard
 - [Dune Raid Cache](Raid-Caches#dune-raid-cache)
-- <img src="images/items/worldbreaker_dust.png" width="24" height="24" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 360 XP
 
 Advancements: **Dune Devourer**, plus the challenges **Nekhraz: Against the Clock** (win within 5 minutes of the summoning) and **Nekhraz: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).

@@ -1,4 +1,5 @@
-// Renders the inventory icons of vanilla items straight from the Minecraft client jar: flat items are their item
+// Renders the inventory icons of vanilla items straight from the Minecraft client jar (and of mod blocks from the mod's
+// resource folders, which are searched first): flat items are their item
 // texture, blocks are drawn as the isometric 3D icon the inventory shows (block models with elements, face UVs and
 // side shading). Used by build.js; needs no npm packages (own zip reader and PNG codec on top of zlib).
 const fs = require('fs'), path = require('path'), zlib = require('zlib'), os = require('os');
@@ -96,8 +97,9 @@ const add = (a, b) => a.map((x, i) => x + b[i]), sub = (a, b) => a.map((x, i) =>
 const SIZE = 64; // output pixels; the inventory slot is 16 GUI pixels
 const SHADE = { up: 1, down: 0.5, north: 0.8, south: 0.8, east: 0.6, west: 0.6 };
 
-function createRenderer(jarFile) {
-  const zip = openZip(jarFile);
+function createRenderer(jarFile, resourceDirs = []) {
+  const jar = openZip(jarFile);
+  const zip = name => { for (const d of resourceDirs) { const f = path.join(d, name); if (fs.existsSync(f)) return fs.readFileSync(f); } return jar(name); };
   const json = name => { const b = zip(name); return b ? JSON.parse(b.toString('utf8')) : null; };
   const lang = json('assets/minecraft/lang/en_us.json') || {};
   const texCache = new Map();
@@ -258,7 +260,8 @@ function createRenderer(jarFile) {
   return { render, name, tagItem };
 }
 
-module.exports = { findClientJar, createRenderer };
+const blankPng = () => encodePng({ w: SIZE, h: SIZE, data: new Uint8Array(SIZE * SIZE * 4) });
+module.exports = { findClientJar, createRenderer, blankPng };
 
 // node _generator/vanilla-icons.js <out dir> <item id>... renders single icons for checking
 if (require.main === module) {

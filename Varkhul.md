@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | Nether Shrine |
-| Offering | <img src="images/items/molten_war_core.png" width="24" height="24" alt="Molten War Core" title="Molten War Core"> Molten War Core |
+| Offering | <img align="middle" src="images/items/molten_war_core.png" width="32" height="32" alt="Molten War Core" title="Molten War Core"> Molten War Core |
 | Where | Nether Wastes, Basalt Deltas, Crimson Forest |
 
 Put the offering into the shrine and start the ritual. See [Shrines and Rituals](Shrines-and-Rituals).
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/vanilla/magma_cream.png" width="32" height="32" alt="Magma Cream" title="Magma Cream"></td><td align="center" width="40" height="40"><img src="images/vanilla/blaze_rod.png" width="32" height="32" alt="Blaze Rod" title="Blaze Rod"></td><td align="center" width="40" height="40"><img src="images/vanilla/magma_cream.png" width="32" height="32" alt="Magma Cream" title="Magma Cream"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"></td><td align="center" width="40" height="40"><img src="images/vanilla/netherite_scrap.png" width="32" height="32" alt="Netherite Scrap" title="Netherite Scrap"></td><td align="center" width="40" height="40"><img src="images/vanilla/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/magma_cream.png" width="32" height="32" alt="Magma Cream" title="Magma Cream"></td><td align="center" width="40" height="40"><img src="images/vanilla/blaze_rod.png" width="32" height="32" alt="Blaze Rod" title="Blaze Rod"></td><td align="center" width="40" height="40"><img src="images/vanilla/magma_cream.png" width="32" height="32" alt="Magma Cream" title="Magma Cream"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/molten_war_core.png" width="32" height="32" alt="Molten War Core" title="Molten War Core"><br><b>Molten War Core</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/vanilla/magma_cream.png" width="40" height="40" alt="Magma Cream" title="Magma Cream"></td><td align="center"><img src="images/vanilla/blaze_rod.png" width="40" height="40" alt="Blaze Rod" title="Blaze Rod"></td><td align="center"><img src="images/vanilla/magma_cream.png" width="40" height="40" alt="Magma Cream" title="Magma Cream"></td></tr><tr><td align="center"><img src="images/vanilla/obsidian.png" width="40" height="40" alt="Obsidian" title="Obsidian"></td><td align="center"><img src="images/vanilla/netherite_scrap.png" width="40" height="40" alt="Netherite Scrap" title="Netherite Scrap"></td><td align="center"><img src="images/vanilla/obsidian.png" width="40" height="40" alt="Obsidian" title="Obsidian"></td></tr><tr><td align="center"><img src="images/vanilla/magma_cream.png" width="40" height="40" alt="Magma Cream" title="Magma Cream"></td><td align="center"><img src="images/vanilla/blaze_rod.png" width="40" height="40" alt="Blaze Rod" title="Blaze Rod"></td><td align="center"><img src="images/vanilla/magma_cream.png" width="40" height="40" alt="Magma Cream" title="Magma Cream"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/molten_war_core.png" width="48" height="48" alt="Molten War Core" title="Molten War Core"><br><b>Molten War Core</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -59,10 +59,10 @@ Flames, burning strikes and nether-forged pressure.
 
 ## Rewards
 Every player who fought within 96 blocks gets:
-- <img src="images/items/infernal_element.png" width="24" height="24" alt="Infernal Element" title="Infernal Element"> Infernal Element
-- <img src="images/items/varkhul_shard.png" width="24" height="24" alt="Varkhul Shard" title="Varkhul Shard"> Varkhul Shard
+- <img align="middle" src="images/items/infernal_element.png" width="32" height="32" alt="Infernal Element" title="Infernal Element"> Infernal Element
+- <img align="middle" src="images/items/varkhul_shard.png" width="32" height="32" alt="Varkhul Shard" title="Varkhul Shard"> Varkhul Shard
 - [Infernal Raid Cache](Raid-Caches#infernal-raid-cache)
-- <img src="images/items/worldbreaker_dust.png" width="24" height="24" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 440 XP
 
 Advancements: **Infernal Conqueror**, plus the challenges **Varkhul: Against the Clock** (win within 5 minutes of the summoning) and **Varkhul: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).

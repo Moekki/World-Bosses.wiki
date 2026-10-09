@@ -5,7 +5,7 @@ All World Bosses advancements are in their own tab. Challenges need something ex
 - **Against the Clock** – defeat the boss within 5 minutes of the summoning.
 - **No Armor Needed** – never wear any armor (including an elytra or a carved pumpkin) near the boss during the whole fight. Taking it off before the last hit does not count. Weapons and shields are fine.
 
--  **World Bosses** – Challenge the ancient world bosses. *(task)*
+- <img src="images/blocks/overworld_shrine.png" width="20" height="20" alt="Overworld Boss Shrine" title="Overworld Boss Shrine"> **World Bosses** – Challenge the ancient world bosses. *(task)*
   - <img src="images/items/dune_element.png" width="20" height="20" alt="Dune Element" title="Dune Element"> **Dune Devourer** – Defeat Nekhraz, the Dune Devourer. *(challenge)*
     - <img src="images/vanilla/clock.png" width="20" height="20" alt="Clock" title="Clock"> **Nekhraz: Against the Clock** – Defeat Nekhraz within 5 minutes of the summoning *(challenge)*
     - <img src="images/vanilla/armor_stand.png" width="20" height="20" alt="Armor Stand" title="Armor Stand"> **Nekhraz: No Armor Needed** – Defeat Nekhraz without wearing any armor during the whole fight *(challenge)*

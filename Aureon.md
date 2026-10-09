@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | Overworld Shrine |
-| Offering | <img src="images/items/storm_sigil.png" width="24" height="24" alt="Storm Sigil" title="Storm Sigil"> Storm Sigil |
+| Offering | <img align="middle" src="images/items/storm_sigil.png" width="32" height="32" alt="Storm Sigil" title="Storm Sigil"> Storm Sigil |
 | Where | Windswept Hills, Windswept Gravelly Hills, Windswept Forest, Jagged Peaks, Frozen Peaks, Stony Peaks, Meadow |
 
 Put the offering into the shrine and start the ritual. See [Shrines and Rituals](Shrines-and-Rituals).
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/vanilla/copper_ingot.png" width="32" height="32" alt="Copper Ingot" title="Copper Ingot"></td><td align="center" width="40" height="40"><img src="images/vanilla/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"></td><td align="center" width="40" height="40"><img src="images/vanilla/copper_ingot.png" width="32" height="32" alt="Copper Ingot" title="Copper Ingot"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/feather.png" width="32" height="32" alt="Feather" title="Feather"></td><td align="center" width="40" height="40"><img src="images/vanilla/lightning_rod.png" width="32" height="32" alt="Lightning Rod" title="Lightning Rod"></td><td align="center" width="40" height="40"><img src="images/vanilla/feather.png" width="32" height="32" alt="Feather" title="Feather"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/copper_ingot.png" width="32" height="32" alt="Copper Ingot" title="Copper Ingot"></td><td align="center" width="40" height="40"><img src="images/vanilla/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"></td><td align="center" width="40" height="40"><img src="images/vanilla/copper_ingot.png" width="32" height="32" alt="Copper Ingot" title="Copper Ingot"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/storm_sigil.png" width="32" height="32" alt="Storm Sigil" title="Storm Sigil"><br><b>Storm Sigil</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/vanilla/copper_ingot.png" width="40" height="40" alt="Copper Ingot" title="Copper Ingot"></td><td align="center"><img src="images/vanilla/amethyst_shard.png" width="40" height="40" alt="Amethyst Shard" title="Amethyst Shard"></td><td align="center"><img src="images/vanilla/copper_ingot.png" width="40" height="40" alt="Copper Ingot" title="Copper Ingot"></td></tr><tr><td align="center"><img src="images/vanilla/feather.png" width="40" height="40" alt="Feather" title="Feather"></td><td align="center"><img src="images/vanilla/lightning_rod.png" width="40" height="40" alt="Lightning Rod" title="Lightning Rod"></td><td align="center"><img src="images/vanilla/feather.png" width="40" height="40" alt="Feather" title="Feather"></td></tr><tr><td align="center"><img src="images/vanilla/copper_ingot.png" width="40" height="40" alt="Copper Ingot" title="Copper Ingot"></td><td align="center"><img src="images/vanilla/amethyst_shard.png" width="40" height="40" alt="Amethyst Shard" title="Amethyst Shard"></td><td align="center"><img src="images/vanilla/copper_ingot.png" width="40" height="40" alt="Copper Ingot" title="Copper Ingot"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/storm_sigil.png" width="48" height="48" alt="Storm Sigil" title="Storm Sigil"><br><b>Storm Sigil</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -59,10 +59,10 @@ Lightning dives, thunder cages, static storms and wind bursts punish careless mo
 
 ## Rewards
 Every player who fought within 96 blocks gets:
-- <img src="images/items/storm_element.png" width="24" height="24" alt="Storm Element" title="Storm Element"> Storm Element
-- <img src="images/items/aureon_shard.png" width="24" height="24" alt="Aureon Shard" title="Aureon Shard"> Aureon Shard
+- <img align="middle" src="images/items/storm_element.png" width="32" height="32" alt="Storm Element" title="Storm Element"> Storm Element
+- <img align="middle" src="images/items/aureon_shard.png" width="32" height="32" alt="Aureon Shard" title="Aureon Shard"> Aureon Shard
 - [Storm Raid Cache](Raid-Caches#storm-raid-cache)
-- <img src="images/items/worldbreaker_dust.png" width="24" height="24" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 320 XP
 
 Advancements: **Stormbound Victor**, plus the challenges **Aureon: Against the Clock** (win within 5 minutes of the summoning) and **Aureon: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).

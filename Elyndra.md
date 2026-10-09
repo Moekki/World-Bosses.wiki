@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | End Shrine |
-| Offering | <img src="images/items/shattered_void_crown.png" width="24" height="24" alt="Shattered Void Crown" title="Shattered Void Crown"> Shattered Void Crown |
+| Offering | <img align="middle" src="images/items/shattered_void_crown.png" width="32" height="32" alt="Shattered Void Crown" title="Shattered Void Crown"> Shattered Void Crown |
 | Where | End Highlands, End Midlands, Small End Islands |
 
 Put the offering into the shrine and start the ritual. See [Shrines and Rituals](Shrines-and-Rituals).
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/vanilla/purpur_block.png" width="32" height="32" alt="Purpur Block" title="Purpur Block"></td><td align="center" width="40" height="40"><img src="images/vanilla/dragon_breath.png" width="32" height="32" alt="Dragon's Breath" title="Dragon's Breath"></td><td align="center" width="40" height="40"><img src="images/vanilla/purpur_block.png" width="32" height="32" alt="Purpur Block" title="Purpur Block"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/ender_eye.png" width="32" height="32" alt="Eye of Ender" title="Eye of Ender"></td><td align="center" width="40" height="40"><img src="images/vanilla/end_crystal.png" width="32" height="32" alt="End Crystal" title="End Crystal"></td><td align="center" width="40" height="40"><img src="images/vanilla/ender_eye.png" width="32" height="32" alt="Eye of Ender" title="Eye of Ender"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/purpur_block.png" width="32" height="32" alt="Purpur Block" title="Purpur Block"></td><td align="center" width="40" height="40"><img src="images/vanilla/dragon_breath.png" width="32" height="32" alt="Dragon's Breath" title="Dragon's Breath"></td><td align="center" width="40" height="40"><img src="images/vanilla/purpur_block.png" width="32" height="32" alt="Purpur Block" title="Purpur Block"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/shattered_void_crown.png" width="32" height="32" alt="Shattered Void Crown" title="Shattered Void Crown"><br><b>Shattered Void Crown</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/vanilla/purpur_block.png" width="40" height="40" alt="Purpur Block" title="Purpur Block"></td><td align="center"><img src="images/vanilla/dragon_breath.png" width="40" height="40" alt="Dragon's Breath" title="Dragon's Breath"></td><td align="center"><img src="images/vanilla/purpur_block.png" width="40" height="40" alt="Purpur Block" title="Purpur Block"></td></tr><tr><td align="center"><img src="images/vanilla/ender_eye.png" width="40" height="40" alt="Eye of Ender" title="Eye of Ender"></td><td align="center"><img src="images/vanilla/end_crystal.png" width="40" height="40" alt="End Crystal" title="End Crystal"></td><td align="center"><img src="images/vanilla/ender_eye.png" width="40" height="40" alt="Eye of Ender" title="Eye of Ender"></td></tr><tr><td align="center"><img src="images/vanilla/purpur_block.png" width="40" height="40" alt="Purpur Block" title="Purpur Block"></td><td align="center"><img src="images/vanilla/dragon_breath.png" width="40" height="40" alt="Dragon's Breath" title="Dragon's Breath"></td><td align="center"><img src="images/vanilla/purpur_block.png" width="40" height="40" alt="Purpur Block" title="Purpur Block"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/shattered_void_crown.png" width="48" height="48" alt="Shattered Void Crown" title="Shattered Void Crown"><br><b>Shattered Void Crown</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -58,10 +58,10 @@ Void pressure, chilling control and dangerous ranged patterns.
 
 ## Rewards
 Every player who fought within 112 blocks gets:
-- <img src="images/items/void_element.png" width="24" height="24" alt="Void Element" title="Void Element"> Void Element
-- <img src="images/items/elyndra_shard.png" width="24" height="24" alt="Elyndra Shard" title="Elyndra Shard"> Elyndra Shard
+- <img align="middle" src="images/items/void_element.png" width="32" height="32" alt="Void Element" title="Void Element"> Void Element
+- <img align="middle" src="images/items/elyndra_shard.png" width="32" height="32" alt="Elyndra Shard" title="Elyndra Shard"> Elyndra Shard
 - [Void Raid Cache](Raid-Caches#void-raid-cache)
-- <img src="images/items/worldbreaker_dust.png" width="24" height="24" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 620 XP
 
 Advancements: **Void Ascendant**, plus the challenges **Elyndra: Against the Clock** (win within 5 minutes of the summoning) and **Elyndra: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).

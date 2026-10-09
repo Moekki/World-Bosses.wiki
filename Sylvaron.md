@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | Overworld Shrine |
-| Offering | <img src="images/items/verdant_heart.png" width="24" height="24" alt="Verdant Heart" title="Verdant Heart"> Verdant Heart |
+| Offering | <img align="middle" src="images/items/verdant_heart.png" width="32" height="32" alt="Verdant Heart" title="Verdant Heart"> Verdant Heart |
 | Where | Forest, Dark Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Old Growth Birch Forest |
 
 Put the offering into the shrine and start the ritual. See [Shrines and Rituals](Shrines-and-Rituals).
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/vanilla/moss_block.png" width="32" height="32" alt="Moss Block" title="Moss Block"></td><td align="center" width="40" height="40"><img src="images/vanilla/emerald.png" width="32" height="32" alt="Emerald" title="Emerald"></td><td align="center" width="40" height="40"><img src="images/vanilla/moss_block.png" width="32" height="32" alt="Moss Block" title="Moss Block"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/dark_oak_log.png" width="32" height="32" alt="any Logs" title="any Logs"><br><sub>any</sub></td><td align="center" width="40" height="40"><img src="images/vanilla/golden_apple.png" width="32" height="32" alt="Golden Apple" title="Golden Apple"></td><td align="center" width="40" height="40"><img src="images/vanilla/dark_oak_log.png" width="32" height="32" alt="any Logs" title="any Logs"><br><sub>any</sub></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/moss_block.png" width="32" height="32" alt="Moss Block" title="Moss Block"></td><td align="center" width="40" height="40"><img src="images/vanilla/emerald.png" width="32" height="32" alt="Emerald" title="Emerald"></td><td align="center" width="40" height="40"><img src="images/vanilla/moss_block.png" width="32" height="32" alt="Moss Block" title="Moss Block"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/verdant_heart.png" width="32" height="32" alt="Verdant Heart" title="Verdant Heart"><br><b>Verdant Heart</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/vanilla/moss_block.png" width="40" height="40" alt="Moss Block" title="Moss Block"></td><td align="center"><img src="images/vanilla/emerald.png" width="40" height="40" alt="Emerald" title="Emerald"></td><td align="center"><img src="images/vanilla/moss_block.png" width="40" height="40" alt="Moss Block" title="Moss Block"></td></tr><tr><td align="center"><img src="images/blocks/gloomwood_log.png" width="40" height="40" alt="any Logs" title="any Logs"><br><sub>any</sub></td><td align="center"><img src="images/vanilla/golden_apple.png" width="40" height="40" alt="Golden Apple" title="Golden Apple"></td><td align="center"><img src="images/blocks/gloomwood_log.png" width="40" height="40" alt="any Logs" title="any Logs"><br><sub>any</sub></td></tr><tr><td align="center"><img src="images/vanilla/moss_block.png" width="40" height="40" alt="Moss Block" title="Moss Block"></td><td align="center"><img src="images/vanilla/emerald.png" width="40" height="40" alt="Emerald" title="Emerald"></td><td align="center"><img src="images/vanilla/moss_block.png" width="40" height="40" alt="Moss Block" title="Moss Block"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/verdant_heart.png" width="48" height="48" alt="Verdant Heart" title="Verdant Heart"><br><b>Verdant Heart</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -55,10 +55,10 @@ Roots, heavy melee attacks and nature pressure around the arena.
 
 ## Rewards
 Every player who fought within 96 blocks gets:
-- <img src="images/items/verdant_element.png" width="24" height="24" alt="Verdant Element" title="Verdant Element"> Verdant Element
-- <img src="images/items/sylvaron_shard.png" width="24" height="24" alt="Sylvaron Shard" title="Sylvaron Shard"> Sylvaron Shard
+- <img align="middle" src="images/items/verdant_element.png" width="32" height="32" alt="Verdant Element" title="Verdant Element"> Verdant Element
+- <img align="middle" src="images/items/sylvaron_shard.png" width="32" height="32" alt="Sylvaron Shard" title="Sylvaron Shard"> Sylvaron Shard
 - [Verdant Raid Cache](Raid-Caches#verdant-raid-cache)
-- <img src="images/items/worldbreaker_dust.png" width="24" height="24" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 250 XP
 
 Advancements: **Rootbreaker**, plus the challenges **Sylvaron: Against the Clock** (win within 5 minutes of the summoning) and **Sylvaron: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).

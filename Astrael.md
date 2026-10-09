@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | Primordial Nexus |
-| Offering | <img src="images/items/primordial_keystone.png" width="24" height="24" alt="Primordial Keystone" title="Primordial Keystone"> Primordial Keystone |
+| Offering | <img align="middle" src="images/items/primordial_keystone.png" width="32" height="32" alt="Primordial Keystone" title="Primordial Keystone"> Primordial Keystone |
 | Where | the Primordial Nexus in the Overworld |
 
 The Primordial Keystone is made from the six elemental rewards – every other boss must fall first.
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/verdant_element.png" width="32" height="32" alt="Verdant Element" title="Verdant Element"></td><td align="center" width="40" height="40"><img src="images/items/storm_element.png" width="32" height="32" alt="Storm Element" title="Storm Element"></td><td align="center" width="40" height="40"><img src="images/items/dune_element.png" width="32" height="32" alt="Dune Element" title="Dune Element"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/infernal_element.png" width="32" height="32" alt="Infernal Element" title="Infernal Element"></td><td align="center" width="40" height="40"><img src="images/vanilla/nether_star.png" width="32" height="32" alt="Nether Star" title="Nether Star"></td><td align="center" width="40" height="40"><img src="images/items/soul_element.png" width="32" height="32" alt="Soul Element" title="Soul Element"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/void_element.png" width="32" height="32" alt="Void Element" title="Void Element"></td><td align="center" width="40" height="40"><img src="images/vanilla/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"></td><td align="center" width="40" height="40"><img src="images/vanilla/dragon_breath.png" width="32" height="32" alt="Dragon's Breath" title="Dragon's Breath"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/primordial_keystone.png" width="32" height="32" alt="Primordial Keystone" title="Primordial Keystone"><br><b>Primordial Keystone</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/items/verdant_element.png" width="40" height="40" alt="Verdant Element" title="Verdant Element"></td><td align="center"><img src="images/items/storm_element.png" width="40" height="40" alt="Storm Element" title="Storm Element"></td><td align="center"><img src="images/items/dune_element.png" width="40" height="40" alt="Dune Element" title="Dune Element"></td></tr><tr><td align="center"><img src="images/items/infernal_element.png" width="40" height="40" alt="Infernal Element" title="Infernal Element"></td><td align="center"><img src="images/vanilla/nether_star.png" width="40" height="40" alt="Nether Star" title="Nether Star"></td><td align="center"><img src="images/items/soul_element.png" width="40" height="40" alt="Soul Element" title="Soul Element"></td></tr><tr><td align="center"><img src="images/items/void_element.png" width="40" height="40" alt="Void Element" title="Void Element"></td><td align="center"><img src="images/vanilla/echo_shard.png" width="40" height="40" alt="Echo Shard" title="Echo Shard"></td><td align="center"><img src="images/vanilla/dragon_breath.png" width="40" height="40" alt="Dragon's Breath" title="Dragon's Breath"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/primordial_keystone.png" width="48" height="48" alt="Primordial Keystone" title="Primordial Keystone"><br><b>Primordial Keystone</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -61,11 +61,11 @@ A final encounter that combines primordial power with raid-level pressure.
 
 ## Rewards
 Every player who fought within 128 blocks gets:
-- <img src="images/items/primordial_core.png" width="24" height="24" alt="Primordial Core" title="Primordial Core"> Primordial Core
-- <img src="images/items/astrael_shard.png" width="24" height="24" alt="Astrael Shard" title="Astrael Shard"> Astrael Shard
+- <img align="middle" src="images/items/primordial_core.png" width="32" height="32" alt="Primordial Core" title="Primordial Core"> Primordial Core
+- <img align="middle" src="images/items/astrael_shard.png" width="32" height="32" alt="Astrael Shard" title="Astrael Shard"> Astrael Shard
 - [Primordial Raid Cache](Raid-Caches#primordial-raid-cache)
-- <img src="images/items/primordial_spark.png" width="24" height="24" alt="Primordial Spark" title="Primordial Spark"> Primordial Spark ×1 – lights the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
-- <img src="images/items/worldbreaker_fragment.png" width="24" height="24" alt="Worldbreaker Fragment" title="Worldbreaker Fragment"> Worldbreaker Fragment – for the [Worldbreaker Upgrade Template](Gear-and-Upgrades)
+- <img align="middle" src="images/items/primordial_spark.png" width="32" height="32" alt="Primordial Spark" title="Primordial Spark"> Primordial Spark ×1 – lights the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_fragment.png" width="32" height="32" alt="Worldbreaker Fragment" title="Worldbreaker Fragment"> Worldbreaker Fragment – for the [Worldbreaker Upgrade Template](Gear-and-Upgrades)
 - 1200 XP
 
 Advancements: **Worldbreaker's End**, plus the challenges **Astrael: Against the Clock** (win within 5 minutes of the summoning) and **Astrael: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).

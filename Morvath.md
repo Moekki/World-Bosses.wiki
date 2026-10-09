@@ -8,14 +8,14 @@
 | | |
 |---|---|
 | Shrine | Nether Shrine |
-| Offering | <img src="images/items/eclipse_soulstone.png" width="24" height="24" alt="Eclipse Soulstone" title="Eclipse Soulstone"> Eclipse Soulstone |
+| Offering | <img align="middle" src="images/items/eclipse_soulstone.png" width="32" height="32" alt="Eclipse Soulstone" title="Eclipse Soulstone"> Eclipse Soulstone |
 | Where | Soul Sand Valley |
 
 Put the offering into the shrine and start the ritual. See [Shrines and Rituals](Shrines-and-Rituals).
 
 **Offering recipe**
 
-<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/vanilla/soul_sand.png" width="32" height="32" alt="Soul Sand" title="Soul Sand"></td><td align="center" width="40" height="40"><img src="images/vanilla/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"></td><td align="center" width="40" height="40"><img src="images/vanilla/soul_sand.png" width="32" height="32" alt="Soul Sand" title="Soul Sand"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/wither_skeleton_skull.png" width="32" height="32" alt="Wither Skeleton Skull" title="Wither Skeleton Skull"></td><td align="center" width="40" height="40"><img src="images/vanilla/crying_obsidian.png" width="32" height="32" alt="Crying Obsidian" title="Crying Obsidian"></td><td align="center" width="40" height="40"><img src="images/vanilla/wither_skeleton_skull.png" width="32" height="32" alt="Wither Skeleton Skull" title="Wither Skeleton Skull"></td></tr><tr><td align="center" width="40" height="40"><img src="images/vanilla/soul_sand.png" width="32" height="32" alt="Soul Sand" title="Soul Sand"></td><td align="center" width="40" height="40"><img src="images/vanilla/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"></td><td align="center" width="40" height="40"><img src="images/vanilla/soul_sand.png" width="32" height="32" alt="Soul Sand" title="Soul Sand"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/eclipse_soulstone.png" width="32" height="32" alt="Eclipse Soulstone" title="Eclipse Soulstone"><br><b>Eclipse Soulstone</b></td></tr></table>
+<table><tr><td><table><tr><td align="center"><img src="images/vanilla/soul_sand.png" width="40" height="40" alt="Soul Sand" title="Soul Sand"></td><td align="center"><img src="images/vanilla/echo_shard.png" width="40" height="40" alt="Echo Shard" title="Echo Shard"></td><td align="center"><img src="images/vanilla/soul_sand.png" width="40" height="40" alt="Soul Sand" title="Soul Sand"></td></tr><tr><td align="center"><img src="images/vanilla/wither_skeleton_skull.png" width="40" height="40" alt="Wither Skeleton Skull" title="Wither Skeleton Skull"></td><td align="center"><img src="images/vanilla/crying_obsidian.png" width="40" height="40" alt="Crying Obsidian" title="Crying Obsidian"></td><td align="center"><img src="images/vanilla/wither_skeleton_skull.png" width="40" height="40" alt="Wither Skeleton Skull" title="Wither Skeleton Skull"></td></tr><tr><td align="center"><img src="images/vanilla/soul_sand.png" width="40" height="40" alt="Soul Sand" title="Soul Sand"></td><td align="center"><img src="images/vanilla/echo_shard.png" width="40" height="40" alt="Echo Shard" title="Echo Shard"></td><td align="center"><img src="images/vanilla/soul_sand.png" width="40" height="40" alt="Soul Sand" title="Soul Sand"></td></tr></table></td><td>➜</td><td align="center"><img src="images/items/eclipse_soulstone.png" width="48" height="48" alt="Eclipse Soulstone" title="Eclipse Soulstone"><br><b>Eclipse Soulstone</b></td></tr></table>
 
 ## Stats
 | Stat | Value |
@@ -59,10 +59,10 @@ Dark pressure, soul attacks and punishing raid mechanics.
 
 ## Rewards
 Every player who fought within 96 blocks gets:
-- <img src="images/items/soul_element.png" width="24" height="24" alt="Soul Element" title="Soul Element"> Soul Element
-- <img src="images/items/morvath_shard.png" width="24" height="24" alt="Morvath Shard" title="Morvath Shard"> Morvath Shard
+- <img align="middle" src="images/items/soul_element.png" width="32" height="32" alt="Soul Element" title="Soul Element"> Soul Element
+- <img align="middle" src="images/items/morvath_shard.png" width="32" height="32" alt="Morvath Shard" title="Morvath Shard"> Morvath Shard
 - [Soul Raid Cache](Raid-Caches#soul-raid-cache)
-- <img src="images/items/worldbreaker_dust.png" width="24" height="24" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
+- <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 460 XP
 
 Advancements: **Soul Eclipse Survivor**, plus the challenges **Morvath: Against the Clock** (win within 5 minutes of the summoning) and **Morvath: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
