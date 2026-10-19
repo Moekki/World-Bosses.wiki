@@ -23,8 +23,8 @@ Bosses are built to be fought in the open, not cheesed.
 
 When the boss dies, every player who fought it within its reward radius gets their own rewards:
 
-- the boss's **element** and **shard** (Overworld bosses) or its **trophy** (realm bosses),
-- a **raid cache** – see [Raid Caches](Raid-Caches),
+- the boss's **element** (Overworld bosses) or its **trophy** (realm bosses),
+- a **raid cache** – see [Raid Caches](Raid-Caches). The boss shards do not drop directly: they only come out of raid caches that roll rare, epic or legendary,
 - **XP**,
 - materials for the next step: Worldbreaker Dust, a Primordial Spark, Primordium or Shadow Fragments.
 

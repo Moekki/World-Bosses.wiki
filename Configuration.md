@@ -259,6 +259,37 @@ Natural mob spawning in the Worldbreaker realm.
 | Setting | Default | What it does |
 |---|---|---|
 | `monsterCap` | `50` | Most hostile mobs at once in the realm per player area (vanilla uses 70). |
+| `stormSpiritSpawnChance` | `0.25` | Share of the storm spirit spawn attempts that succeed (0.25 = one in four). |
+| `stormSpiritMaxNearby` | `3` | No new storm spirits appear while this many are already within 48 blocks. |
+| `stormSpiritPortalSafeRadius` | `64` | Storm spirits never spawn this close to a Worldbreaker portal (blocks). |
+
+### recipes
+
+Switch off recipes of the mod.
+
+| Setting | Default | What it does |
+|---|---|---|
+| `shrineLocatorCompass` | `true` | The Shrine Locator Compass can be crafted. Off also stops existing compasses from working. Takes effect after /worldbosses reload and /reload. |
+| `shrines` | `true` | The Overworld, Nether and End shrines can be crafted. Off: only the shrines in the world can be used. Takes effect after /worldbosses reload and /reload. |
+
+### codex
+
+The Boss Codex book.
+
+| Setting | Default | What it does |
+|---|---|---|
+| `giveOnFirstJoin` | `true` | Give every player a Boss Codex when they join the world for the first time. |
+
+### partyLinkCompatibility
+
+Works together with the PartyLink mod: parties share boss rewards and hear about summoned bosses.
+
+| Setting | Default | What it does |
+|---|---|---|
+| `enabled` | `true` | Use the PartyLink mod when it is installed. |
+| `shareRewardsWithParty` | `true` | Party members near a defeated boss get the rewards and advancement too, even if they never hit it. |
+| `partyRewardRadius` | `96` | How close to the boss party members must be, in blocks. |
+| `announceSummonsToParty` | `true` | Tell the party when a member summons a boss and ping the boss for them. |
 
 ## Boss settings
 

@@ -59,10 +59,11 @@ Void pressure, chilling control and dangerous ranged patterns.
 ## Rewards
 Every player who fought within 112 blocks gets:
 - <img align="middle" src="images/items/void_element.png" width="32" height="32" alt="Void Element" title="Void Element"> Void Element
-- <img align="middle" src="images/items/elyndra_shard.png" width="32" height="32" alt="Elyndra Shard" title="Elyndra Shard"> Elyndra Shard
 - [Void Raid Cache](Raid-Caches#void-raid-cache)
 - <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 620 XP
+
+The Elyndra Shard does not drop from the boss itself: it only comes out of a Void Raid Cache that rolls rare, epic or legendary.
 
 Advancements: **Void Ascendant**, plus the challenges **Elyndra: Against the Clock** (win within 5 minutes of the summoning) and **Elyndra: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
 

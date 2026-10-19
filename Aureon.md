@@ -60,10 +60,11 @@ Lightning dives, thunder cages, static storms and wind bursts punish careless mo
 ## Rewards
 Every player who fought within 96 blocks gets:
 - <img align="middle" src="images/items/storm_element.png" width="32" height="32" alt="Storm Element" title="Storm Element"> Storm Element
-- <img align="middle" src="images/items/aureon_shard.png" width="32" height="32" alt="Aureon Shard" title="Aureon Shard"> Aureon Shard
 - [Storm Raid Cache](Raid-Caches#storm-raid-cache)
 - <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 320 XP
+
+The Aureon Shard does not drop from the boss itself: it only comes out of a Storm Raid Cache that rolls rare, epic or legendary.
 
 Advancements: **Stormbound Victor**, plus the challenges **Aureon: Against the Clock** (win within 5 minutes of the summoning) and **Aureon: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
 

@@ -62,11 +62,12 @@ A final encounter that combines primordial power with raid-level pressure.
 ## Rewards
 Every player who fought within 128 blocks gets:
 - <img align="middle" src="images/items/primordial_core.png" width="32" height="32" alt="Primordial Core" title="Primordial Core"> Primordial Core
-- <img align="middle" src="images/items/astrael_shard.png" width="32" height="32" alt="Astrael Shard" title="Astrael Shard"> Astrael Shard
 - [Primordial Raid Cache](Raid-Caches#primordial-raid-cache)
 - <img align="middle" src="images/items/primordial_spark.png" width="32" height="32" alt="Primordial Spark" title="Primordial Spark"> Primordial Spark ×1 – lights the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - <img align="middle" src="images/items/worldbreaker_fragment.png" width="32" height="32" alt="Worldbreaker Fragment" title="Worldbreaker Fragment"> Worldbreaker Fragment – for the [Worldbreaker Upgrade Template](Gear-and-Upgrades)
 - 1200 XP
+
+The Astrael Shard does not drop from the boss itself: it only comes out of a Primordial Raid Cache that rolls rare, epic or legendary.
 
 Advancements: **Worldbreaker's End**, plus the challenges **Astrael: Against the Clock** (win within 5 minutes of the summoning) and **Astrael: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
 

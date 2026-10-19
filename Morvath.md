@@ -60,10 +60,11 @@ Dark pressure, soul attacks and punishing raid mechanics.
 ## Rewards
 Every player who fought within 96 blocks gets:
 - <img align="middle" src="images/items/soul_element.png" width="32" height="32" alt="Soul Element" title="Soul Element"> Soul Element
-- <img align="middle" src="images/items/morvath_shard.png" width="32" height="32" alt="Morvath Shard" title="Morvath Shard"> Morvath Shard
 - [Soul Raid Cache](Raid-Caches#soul-raid-cache)
 - <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 460 XP
+
+The Morvath Shard does not drop from the boss itself: it only comes out of a Soul Raid Cache that rolls rare, epic or legendary.
 
 Advancements: **Soul Eclipse Survivor**, plus the challenges **Morvath: Against the Clock** (win within 5 minutes of the summoning) and **Morvath: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
 

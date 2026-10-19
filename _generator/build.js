@@ -105,8 +105,12 @@ function recipeHtml(r) {
   if (r.type === 'worldbosses:gear_upgrade') {
     return `<table><tr><td align="center">${ingredientCell(r.template)}</td><td>+</td><td align="center"><sub>Worldbreaker or Shadowbreaker gear</sub></td><td>+</td><td align="center">${ingredientCell(r.addition)}</td><td>➜</td><td align="center"><sub>same gear, one level higher</sub></td></tr></table>`;
   }
+  if (COOKING[r.type]) {
+    return `<table><tr><td align="center">${ingredientCell(r.ingredient)}</td><td>➜</td><td align="center">${icon(out, 48)}<br><b>${nameOf(out)}</b></td></tr></table>`;
+  }
   return `<sub>(${r.type})</sub>`;
 }
+const COOKING = { 'minecraft:smelting': 'Furnace', 'minecraft:smoking': 'Smoker', 'minecraft:campfire_cooking': 'Campfire', 'minecraft:blasting': 'Blast Furnace' };
 const recipeFor = id => RECIPES.find(r => resultId(r) === id);
 const recipeTitle = r => r.type === 'worldbosses:gear_upgrade' ? 'Gear upgrade (+1 to +5)' : nameOf(resultId(r));
 
@@ -215,10 +219,11 @@ ${skills(c)}
 ## Rewards
 Every player who fought within ${c.participantRewardRadius} blocks gets:
 - ${itemLabel(b.element)}
-- ${itemLabel(b.shard)}
 - ${cacheSummary(b.cache)}
 ${extra}
 - ${c.xpReward} XP
+
+The ${nameOf(b.shard)} does not drop from the boss itself: it only comes out of a ${nameOf('worldbosses:' + b.cache)} that rolls rare, epic or legendary.
 
 Advancements: **${advTitle(b.adv)}**, plus the challenges **${advTitle(b.adv + '_speed')}** (win within 5 minutes of the summoning) and **${advTitle(b.adv + '_unarmored')}** (never wear armor during the fight). See [Advancements](Advancements).
 
@@ -293,7 +298,7 @@ function recipesPage() {
     ['Shadowbreaker', ['shadowbreaker_alloy', 'shadowbreaker_upgrade_template']],
   ];
   const used = new Set();
-  let md = `# Recipes\n\nEvery crafting and smithing recipe of World Bosses. The same recipes are in the Boss Codex and the Realm Codex in game.\n\n`;
+  let md = `# Recipes\n\nEvery crafting, smithing and cooking recipe of World Bosses. The same recipes are in the Boss Codex and the Realm Codex in game.\n\n`;
   for (const [title, ids] of groups) {
     md += `## ${title}\n\n`;
     for (const id of ids) {
@@ -305,6 +310,16 @@ function recipesPage() {
   for (const r of smithing) { used.add(r.id); md += `### ${nameOf(resultId(r))}\n\n${recipeHtml(r)}\n\n`; }
   const upg = RECIPES.filter(r => r.type === 'worldbosses:gear_upgrade');
   for (const r of upg) { used.add(r.id); md += `### Gear upgrade (+1 to +5)\n\n${recipeHtml(r)}\n\nEach level costs as many Primordium Ingots as the level it reaches (+1 = 1 ingot … +5 = 5). The hammer is not used up. See [Gear and Upgrades](Gear-and-Upgrades).\n\n`; }
+  const cooking = RECIPES.filter(r => !used.has(r.id) && COOKING[r.type]);
+  if (cooking.length) {
+    md += `## Cooking\n\n`;
+    for (const out of [...new Set(cooking.map(resultId))]) {
+      const variants = cooking.filter(r => resultId(r) === out);
+      variants.forEach(r => used.add(r.id));
+      const stations = variants.map(r => `${COOKING[r.type]} (${r.cookingtime / 20} s)`).join(', ');
+      md += `### ${nameOf(out)}\n\n${recipeHtml(variants[0])}\n\n${stations}\n\n`;
+    }
+  }
   const rest = RECIPES.filter(r => !used.has(r.id));
   if (rest.length) { md += `## Other\n\n`; for (const r of rest) md += `### ${recipeTitle(r)}\n\n${recipeHtml(r)}\n\n`; }
   write('Recipes', md);

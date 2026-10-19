@@ -60,10 +60,11 @@ Flames, burning strikes and nether-forged pressure.
 ## Rewards
 Every player who fought within 96 blocks gets:
 - <img align="middle" src="images/items/infernal_element.png" width="32" height="32" alt="Infernal Element" title="Infernal Element"> Infernal Element
-- <img align="middle" src="images/items/varkhul_shard.png" width="32" height="32" alt="Varkhul Shard" title="Varkhul Shard"> Varkhul Shard
 - [Infernal Raid Cache](Raid-Caches#infernal-raid-cache)
 - <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 440 XP
+
+The Varkhul Shard does not drop from the boss itself: it only comes out of a Infernal Raid Cache that rolls rare, epic or legendary.
 
 Advancements: **Infernal Conqueror**, plus the challenges **Varkhul: Against the Clock** (win within 5 minutes of the summoning) and **Varkhul: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
 

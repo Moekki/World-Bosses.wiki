@@ -56,10 +56,11 @@ Roots, heavy melee attacks and nature pressure around the arena.
 ## Rewards
 Every player who fought within 96 blocks gets:
 - <img align="middle" src="images/items/verdant_element.png" width="32" height="32" alt="Verdant Element" title="Verdant Element"> Verdant Element
-- <img align="middle" src="images/items/sylvaron_shard.png" width="32" height="32" alt="Sylvaron Shard" title="Sylvaron Shard"> Sylvaron Shard
 - [Verdant Raid Cache](Raid-Caches#verdant-raid-cache)
 - <img align="middle" src="images/items/worldbreaker_dust.png" width="32" height="32" alt="Worldbreaker Dust" title="Worldbreaker Dust"> Worldbreaker Dust ×2–4 – for the [Worldbreaker portal](The-Worldbreaker-Realm#opening-the-portal)
 - 250 XP
+
+The Sylvaron Shard does not drop from the boss itself: it only comes out of a Verdant Raid Cache that rolls rare, epic or legendary.
 
 Advancements: **Rootbreaker**, plus the challenges **Sylvaron: Against the Clock** (win within 5 minutes of the summoning) and **Sylvaron: No Armor Needed** (never wear armor during the fight). See [Advancements](Advancements).
 

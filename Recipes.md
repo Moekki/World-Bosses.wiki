@@ -1,6 +1,6 @@
 # Recipes
 
-Every crafting and smithing recipe of World Bosses. The same recipes are in the Boss Codex and the Realm Codex in game.
+Every crafting, smithing and cooking recipe of World Bosses. The same recipes are in the Boss Codex and the Realm Codex in game.
 
 ## Tools & books
 
@@ -201,6 +201,14 @@ Every crafting and smithing recipe of World Bosses. The same recipes are in the 
 <table><tr><td align="center"><img src="images/items/primordial_hammer.png" width="40" height="40" alt="Primordial Hammer" title="Primordial Hammer"></td><td>+</td><td align="center"><sub>Worldbreaker or Shadowbreaker gear</sub></td><td>+</td><td align="center"><img src="images/items/primordium_ingot.png" width="40" height="40" alt="Primordium Ingot" title="Primordium Ingot"></td><td>➜</td><td align="center"><sub>same gear, one level higher</sub></td></tr></table>
 
 Each level costs as many Primordium Ingots as the level it reaches (+1 = 1 ingot … +5 = 5). The hammer is not used up. See [Gear and Upgrades](Gear-and-Upgrades).
+
+## Cooking
+
+### Dried Gloomberries
+
+<table><tr><td align="center"><img src="images/items/gloomberries.png" width="40" height="40" alt="Gloomberries" title="Gloomberries"></td><td>➜</td><td align="center"><img src="images/items/dried_gloomberries.png" width="48" height="48" alt="Dried Gloomberries" title="Dried Gloomberries"><br><b>Dried Gloomberries</b></td></tr></table>
+
+Furnace (10 s), Campfire (30 s), Smoker (10 s)
 
 ## Other
 
