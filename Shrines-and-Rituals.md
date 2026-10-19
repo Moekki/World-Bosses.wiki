@@ -9,7 +9,7 @@ Bosses of the Overworld, the Nether and the End are summoned at shrines. Each sh
 | End Shrine | End | <img src="images/items/shattered_void_crown.png" width="20"> Shattered Void Crown ([Elyndra](Elyndra)) |
 | Primordial Nexus | Overworld (rare) | <img src="images/items/primordial_keystone.png" width="20"> Primordial Keystone ([Astrael](Astrael)) |
 
-Some bosses can only be summoned in certain biomes – for example Sylvaron only in old forests. Each boss page lists where.
+Some bosses can only be summoned in certain biomes – for example Sylvaron only in forests and old-growth taigas. Each boss page lists where.
 
 ## Finding shrines
 

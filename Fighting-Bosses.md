@@ -28,7 +28,7 @@ When the boss dies, every player who fought it within its reward radius gets the
 - **XP**,
 - materials for the next step: Worldbreaker Dust, a Primordial Spark, Primordium or Shadow Fragments.
 
-If nobody is close enough when the boss dies, the rewards drop on the ground.
+If nobody is close enough when the boss dies, the rewards drop on the ground. With the PartyLink mod, party members near the boss share the rewards – see [Installation](Installation#compatibility).
 
 ## Challenges
 

@@ -59,7 +59,7 @@ A full upgrade from +0 to +5 costs 15 ingots.
 | Armor | +0.5 armor and +0.5 toughness per piece |
 | Sword, axe | +0.5 attack damage |
 | Tools | +2 mining efficiency |
-| Shields | +10% durability, and the pause after an axe knocks the shield down is 8% shorter |
+| Shields | +10% durability, and the pause after an axe knocks the shield down is 8% shorter (the shorter pause: Minecraft 1.21.11 and newer) |
 
 At +5 the item gets a special glint, and every +5 armor piece you wear adds to a golden-violet shimmer around you.
 
@@ -91,4 +91,4 @@ Minecraft counts at most 30 armor points. Worldbreaker armor at +5 already goes 
 | Worldbreaker Shield | 1008 | 80% |
 | Shadowbreaker Shield | 1344 | 60% |
 
-All values are before upgrades. Recipes: [Recipes](Recipes).
+All values are before upgrades. On Minecraft 1.20.1 and 1.21.1 the realm shields only have more durability; the pause after an axe hit is the normal one there. Recipes: [Recipes](Recipes).

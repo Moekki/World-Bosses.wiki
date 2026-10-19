@@ -8,7 +8,7 @@ Find shrines, summon and defeat the six elemental bosses, collect their elements
 
 <img src="images/items/boss_codex.png" width="32">
 
-Every player gets a **Boss Codex** the first time they join a world or server. Right-click it to read it. It has a short tutorial, a page for every boss (shrine, offering, abilities, rewards) and all recipes. If you lose it, craft a new one – see [Recipes](Recipes#boss-codex).
+Every player gets a **Boss Codex** the first time they join a world or server (servers can turn this off with `codex.giveOnFirstJoin`). Right-click it to read it. It has a short tutorial, a page for every boss (shrine, offering, abilities, rewards) and all recipes. If you lose it, craft a new one – see [Recipes](Recipes#boss-codex).
 
 The realm has its own book, the **Realm Codex** <img src="images/items/realm_codex.png" width="24">. You find it in chests in gnome and nymph villages.
 

@@ -35,7 +35,7 @@ Goblins, dark slimes and shadow vipers also appear in daylight.
 | **Cloud Sheep** | 2–3 | Its fleece is a real cloud: shear it for cloud blocks, and the cloud grows back after a while. With its fleece it floats down gently. Breed it with wheat. |
 | **Sky Jellyfish** | 2–3 | A glowing, translucent jellyfish drifting a few blocks above the islands. Harmless; drops glowstone dust and slime balls. |
 | **Star Hummingbird** | 3–5 | Tiny glittering birds that dart in flocks around the goldleaf trees. |
-| **Storm Spirit** (hostile) | 1–2 | A wisp of storm cloud that haunts the heights at night. It circles above you and blasts gusts of wind that throw you around – stay away from the island edges. It fades at sunrise. |
+| **Storm Spirit** (hostile) | 1–2 | A wisp of storm cloud that haunts the heights at night. It circles above you and blasts gusts of wind that throw you around – stay away from the island edges. It fades at sunrise. At most 3 appear within 48 blocks, and never within 64 blocks of a Worldbreaker portal. |
 
 ## Elite
 

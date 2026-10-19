@@ -29,3 +29,4 @@ Your config is kept when you update. New settings are added with their default v
 ## Compatibility
 
 - **Loyal Companions** – tamed companions can fight bosses. Their damage per hit is capped so a pack of pets cannot melt a boss, and the owner counts as a participant for rewards. See `loyalCompanionsCompatibility` in the [Configuration](Configuration#loyalcompanionscompatibility).
+- **PartyLink** – party members near a defeated boss get the rewards and the advancement too, even if they never hit it, and the party is told when a member summons a boss. See `partyLinkCompatibility` in the [Configuration](Configuration#partylinkcompatibility).
