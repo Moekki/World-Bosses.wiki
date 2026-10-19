@@ -24,6 +24,9 @@ if (!VANILLA) console.warn(`no Minecraft ${MC_VERSION} client jar found (set MC_
 const CFG_TEXT = read(path.join(CONFIG, 'worldbosses.json'));
 const CFG = JSON.parse(stripComments(CFG_TEXT));
 const write = (name, text) => { fs.writeFileSync(path.join(WIKI, name + '.md'), text.trim() + '\n'); console.log('wrote', name); };
+// the footer names the mod version the pages were generated from
+const MOD_VERSION = (read(path.join(MOD, 'gradle.properties')).match(/^mod_version=(.+)$/m) || [])[1]?.trim();
+write('_Footer', `World Bosses wiki · written for version ${MOD_VERSION} · boss values are the defaults and can be changed by the server owner`);
 
 // ---------------- config comments, parsed from ConfigComments.java
 const COMMENTS = {};
