@@ -33,7 +33,7 @@ Goblins, dark slimes and shadow vipers also appear in daylight.
 | **Angel** (neutral) | village | A winged guardian. Harm an angel or a nymph and every angel nearby hurls spears of light at you until you fall. Lives only in nymph villages. |
 | **Pegasus** (tameable mount) | 1–2 | Tame it like a horse by riding it; horse food helps. Saddled, it flies: hold jump to climb, let go to glide. It is faster in the air and never takes fall damage. |
 | **Cloud Sheep** | 2–3 | Its fleece is a real cloud: shear it for cloud blocks, and the cloud grows back after a while. With its fleece it floats down gently. Breed it with wheat. |
-| **Sky Jellyfish** | 2–3 | A glowing, translucent jellyfish drifting a few blocks above the islands. Harmless; drops glowstone dust. |
+| **Sky Jellyfish** | 2–3 | A glowing, translucent jellyfish drifting a few blocks above the islands. Harmless; drops glowstone dust and slime balls. |
 | **Star Hummingbird** | 3–5 | Tiny glittering birds that dart in flocks around the goldleaf trees. |
 | **Storm Spirit** (hostile) | 1–2 | A wisp of storm cloud that haunts the heights at night. It circles above you and blasts gusts of wind that throw you around – stay away from the island edges. It fades at sunrise. |
 
